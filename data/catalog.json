@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "partial",
-  "generatedAt": "2026-12-09T22:42:50.730Z",
+  "generatedAt": "2026-12-11T00:34:16.284Z",
   "countryCount": 15,
   "countries": [
     {
@@ -23,7 +23,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 0,
-      "y10": 2.72,
+      "y10": 2.694,
       "debtDefinition": "Central government debt, total, % of GDP"
     },
     {
@@ -34,7 +34,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 136.7,
-      "y10": 4.68,
+      "y10": 4.497,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -56,7 +56,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 115.7,
-      "y10": 4.89,
+      "y10": 4.81,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -100,7 +100,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 100.5,
-      "y10": 4.066,
+      "y10": 3.888,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -111,7 +111,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 44.7,
-      "y10": 3.535,
+      "y10": 3.392,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -133,7 +133,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 108.1,
-      "y10": 4.38,
+      "y10": 4.34,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -144,7 +144,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 80.7,
-      "y10": 3.69,
+      "y10": 3.553,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -155,7 +155,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 89.2,
-      "y10": 3.917,
+      "y10": 3.739,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {

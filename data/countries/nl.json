@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "live",
-  "generatedAt": "2026-12-09T22:42:50.730Z",
+  "generatedAt": "2026-12-11T00:34:16.284Z",
   "country": {
     "id": "nl",
     "code": "NL",
@@ -26,10 +26,10 @@
     "nextYear": null
   },
   "market": {
-    "asOf": "2026-10",
+    "asOf": "2026-11",
     "y2": null,
     "y5": null,
-    "y10": 3.535,
+    "y10": 3.392,
     "y30": null,
     "curveSource": "https://data-api.ecb.europa.eu/service/data/IRS/M.NL.L.L40.CI.0000.EUR.N.Z?format=csvdata",
     "s2s10": null,

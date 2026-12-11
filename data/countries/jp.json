@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "live",
-  "generatedAt": "2026-12-09T22:42:50.730Z",
+  "generatedAt": "2026-12-11T00:34:16.284Z",
   "country": {
     "id": "jp",
     "code": "JP",
@@ -26,14 +26,14 @@
     "nextYear": null
   },
   "market": {
-    "asOf": "2026-12-08",
-    "y2": 1.837,
-    "y5": 2.117,
-    "y10": 2.72,
-    "y30": 3.959,
+    "asOf": "2026-12-09",
+    "y2": 1.822,
+    "y5": 2.088,
+    "y10": 2.694,
+    "y30": 3.951,
     "curveSource": "https://raw.githubusercontent.com/Botapi33/bondstats-global-yield-curve-database/main/data/markets/jp.json",
-    "s2s10": 88.3,
-    "s5s30": 184.2
+    "s2s10": 87.2,
+    "s5s30": 186.3
   },
   "ratings": {
     "sp": null,
