@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "status": "live",
-  "generatedAt": "2026-12-11T00:34:16.284Z",
+  "status": "error",
+  "generatedAt": "2026-12-12T00:45:43.524Z",
   "country": {
     "id": "jp",
     "code": "JP",
@@ -13,28 +13,8 @@
     "dmo": "Ministry of Finance Japan",
     "dmoUrl": "https://www.mof.go.jp/english/policy/jgbs/"
   },
-  "fiscal": {
-    "referenceYear": 2025,
-    "debtDefinition": "Central government debt, total, % of GDP",
-    "grossDebtPctGdp": 0,
-    "grossDebtUsdBn": 0,
-    "nominalGdpUsdBn": 4435.2,
-    "fiscalBalancePctGdp": null,
-    "realGrowthPct": 1.2,
-    "inflationPct": 3.2,
-    "nextYearDebtPctGdp": null,
-    "nextYear": null
-  },
-  "market": {
-    "asOf": "2026-12-09",
-    "y2": 1.822,
-    "y5": 2.088,
-    "y10": 2.694,
-    "y30": 3.951,
-    "curveSource": "https://raw.githubusercontent.com/Botapi33/bondstats-global-yield-curve-database/main/data/markets/jp.json",
-    "s2s10": 87.2,
-    "s5s30": 186.3
-  },
+  "fiscal": {},
+  "market": {},
   "ratings": {
     "sp": null,
     "moodys": null,
@@ -48,84 +28,9 @@
     "asOf": null,
     "sourceUrl": "https://www.mof.go.jp/english/policy/jgbs/"
   },
-  "history": {
-    "debtPctGdp": {
-      "1990": 0,
-      "1991": 0,
-      "1992": 0,
-      "1993": 0,
-      "1994": 0,
-      "1995": 0,
-      "1996": 0,
-      "1997": 0,
-      "1998": 0,
-      "1999": 0,
-      "2000": 0,
-      "2001": 0,
-      "2002": 0,
-      "2003": 0,
-      "2004": 0,
-      "2005": 0,
-      "2006": 0,
-      "2007": 0,
-      "2008": 0,
-      "2009": 0,
-      "2010": 0,
-      "2011": 0,
-      "2012": 0,
-      "2013": 0,
-      "2014": 0,
-      "2015": 0,
-      "2016": 0,
-      "2017": 0,
-      "2018": 0,
-      "2019": 0,
-      "2020": 0,
-      "2021": 0,
-      "2022": 0,
-      "2023": 0,
-      "2024": 0,
-      "2025": 0
-    },
-    "fiscalBalancePctGdp": {}
-  },
+  "history": {},
   "rights": {
-    "fiscal": {
-      "source": "World Bank World Development Indicators",
-      "licenseUrl": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    "macro": {
-      "source": "World Bank World Development Indicators",
-      "licenseUrl": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    "market": {
-      "source": "https://raw.githubusercontent.com/Botapi33/bondstats-global-yield-curve-database/main/data/markets/jp.json",
-      "licenseUrl": null
-    },
     "bondstatsNotice": "https://www.bondstats.org/data-license/"
   },
-  "sources": [
-    {
-      "name": "World Bank World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/JP/indicator/GC.DOD.TOTL.GD.ZS?format=json&per_page=100&date=1990:2030",
-      "status": "ok",
-      "rights": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    {
-      "name": "World Bank World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/JP/indicator/NY.GDP.MKTP.CD?format=json&per_page=100&date=1990:2030",
-      "status": "ok",
-      "rights": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    {
-      "name": "Sovereign yield source",
-      "url": "https://raw.githubusercontent.com/Botapi33/bondstats-global-yield-curve-database/main/data/markets/jp.json",
-      "status": "ok"
-    },
-    {
-      "name": "Ministry of Finance Japan",
-      "url": "https://www.mof.go.jp/english/policy/jgbs/",
-      "status": "reference"
-    }
-  ]
+  "lastError": "This operation was aborted"
 }

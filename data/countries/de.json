@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "live",
-  "generatedAt": "2026-12-11T00:34:16.284Z",
+  "generatedAt": "2026-12-12T00:45:43.524Z",
   "country": {
     "id": "de",
     "code": "DE",
@@ -26,14 +26,14 @@
     "nextYear": null
   },
   "market": {
-    "asOf": "2026-12-10",
-    "y2": 3.03,
-    "y5": 3,
-    "y10": 3.24,
-    "y30": 3.7,
+    "asOf": "2026-12-11",
+    "y2": 2.97,
+    "y5": 2.94,
+    "y10": 3.2,
+    "y30": 3.71,
     "curveSource": "https://raw.githubusercontent.com/Botapi33/bondstats-global-yield-curve-database/main/data/markets/de.json",
-    "s2s10": 21,
-    "s5s30": 70
+    "s2s10": 23,
+    "s5s30": 77
   },
   "ratings": {
     "sp": null,
