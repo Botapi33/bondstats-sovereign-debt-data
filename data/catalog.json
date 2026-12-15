@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "partial",
-  "generatedAt": "2026-12-12T00:45:43.524Z",
+  "generatedAt": "2026-12-15T03:59:18.207Z",
   "countryCount": 15,
   "countries": [
     {
@@ -9,22 +9,22 @@
       "code": "US",
       "name": "United States",
       "slug": "united-states",
-      "status": "error",
-      "referenceYear": null,
-      "grossDebtPctGdp": null,
-      "y10": null,
-      "lastError": "This operation was aborted"
+      "status": "live",
+      "referenceYear": 2025,
+      "grossDebtPctGdp": 0,
+      "y10": 4.77,
+      "debtDefinition": "Central government debt, total, % of GDP"
     },
     {
       "id": "jp",
       "code": "JP",
       "name": "Japan",
       "slug": "japan",
-      "status": "error",
-      "referenceYear": null,
-      "grossDebtPctGdp": null,
-      "y10": null,
-      "lastError": "This operation was aborted"
+      "status": "live",
+      "referenceYear": 2025,
+      "grossDebtPctGdp": 0,
+      "y10": 2.591,
+      "debtDefinition": "Central government debt, total, % of GDP"
     },
     {
       "id": "it",
@@ -45,7 +45,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 62.8,
-      "y10": 3.2,
+      "y10": 3.18,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -108,11 +108,11 @@
       "code": "NL",
       "name": "Netherlands",
       "slug": "netherlands",
-      "status": "error",
-      "referenceYear": null,
-      "grossDebtPctGdp": null,
-      "y10": null,
-      "lastError": "This operation was aborted"
+      "status": "live",
+      "referenceYear": 2025,
+      "grossDebtPctGdp": 44.7,
+      "y10": 3.392,
+      "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
       "id": "ch",
