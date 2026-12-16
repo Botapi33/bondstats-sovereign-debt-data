@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "partial",
-  "generatedAt": "2026-12-16T03:06:29.814Z",
+  "generatedAt": "2026-12-16T18:18:08.255Z",
   "countryCount": 15,
   "countries": [
     {
@@ -9,33 +9,33 @@
       "code": "US",
       "name": "United States",
       "slug": "united-states",
-      "status": "live",
-      "referenceYear": 2025,
-      "grossDebtPctGdp": 0,
-      "y10": 4.77,
-      "debtDefinition": "Central government debt, total, % of GDP"
+      "status": "error",
+      "referenceYear": null,
+      "grossDebtPctGdp": null,
+      "y10": null,
+      "lastError": "This operation was aborted"
     },
     {
       "id": "jp",
       "code": "JP",
       "name": "Japan",
       "slug": "japan",
-      "status": "live",
-      "referenceYear": 2025,
-      "grossDebtPctGdp": 0,
-      "y10": 2.621,
-      "debtDefinition": "Central government debt, total, % of GDP"
+      "status": "error",
+      "referenceYear": null,
+      "grossDebtPctGdp": null,
+      "y10": null,
+      "lastError": "This operation was aborted"
     },
     {
       "id": "it",
       "code": "IT",
       "name": "Italy",
       "slug": "italy",
-      "status": "live",
-      "referenceYear": 2025,
-      "grossDebtPctGdp": 136.7,
-      "y10": 4.497,
-      "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
+      "status": "error",
+      "referenceYear": null,
+      "grossDebtPctGdp": null,
+      "y10": null,
+      "lastError": "This operation was aborted"
     },
     {
       "id": "de",
