@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "status": "live",
-  "generatedAt": "2026-12-17T14:33:49.179Z",
+  "status": "error",
+  "generatedAt": "2026-12-18T14:19:18.809Z",
   "country": {
     "id": "ch",
     "code": "CH",
@@ -13,28 +13,8 @@
     "dmo": "Swiss Federal Finance Administration",
     "dmoUrl": "https://www.efv.admin.ch/efv/en/home.html"
   },
-  "fiscal": {
-    "referenceYear": 2025,
-    "debtDefinition": "Central government debt, total, % of GDP",
-    "grossDebtPctGdp": 0,
-    "grossDebtUsdBn": 0,
-    "nominalGdpUsdBn": 1043.5,
-    "fiscalBalancePctGdp": null,
-    "realGrowthPct": 1.3,
-    "inflationPct": 0.2,
-    "nextYearDebtPctGdp": null,
-    "nextYear": null
-  },
-  "market": {
-    "asOf": null,
-    "y2": null,
-    "y5": null,
-    "y10": null,
-    "y30": null,
-    "curveSource": null,
-    "s2s10": null,
-    "s5s30": null
-  },
+  "fiscal": {},
+  "market": {},
   "ratings": {
     "sp": null,
     "moodys": null,
@@ -48,84 +28,9 @@
     "asOf": null,
     "sourceUrl": "https://www.efv.admin.ch/efv/en/home.html"
   },
-  "history": {
-    "debtPctGdp": {
-      "1990": 12.1423544148203,
-      "1991": 12.850723081837,
-      "1992": 15.0055279302973,
-      "1993": 18.1707419078475,
-      "1994": 19.7701193945842,
-      "1995": 22.16127119765,
-      "1996": 22.5549615406983,
-      "1997": 24.5835138122574,
-      "1998": 26.8292803458755,
-      "1999": 24.6712405524457,
-      "2000": 25.493827182166,
-      "2001": 24.3982058134173,
-      "2002": 29.3043647460377,
-      "2003": 28.4501748765119,
-      "2004": 28.999210101642,
-      "2005": 28.9660183148275,
-      "2006": 25.3815676930954,
-      "2007": 23.2645728562594,
-      "2008": 22.7839840958267,
-      "2009": 21.3379292066506,
-      "2010": 20.6098805096939,
-      "2011": 20.8122296243624,
-      "2012": 20.9939249927212,
-      "2013": 19.8661577696882,
-      "2014": 20.2043865151802,
-      "2015": 20.0896435277265,
-      "2016": 19.0838082260798,
-      "2017": 19.9554681912168,
-      "2018": 18.2949120373139,
-      "2019": 18.567762730375,
-      "2020": 20.4633377506952,
-      "2021": 19.3367603778384,
-      "2022": 16.9722395480807,
-      "2023": 19.1539698862517,
-      "2024": 22.2786942016816,
-      "2025": 0
-    },
-    "fiscalBalancePctGdp": {}
-  },
+  "history": {},
   "rights": {
-    "fiscal": {
-      "source": "World Bank World Development Indicators",
-      "licenseUrl": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    "macro": {
-      "source": "World Bank World Development Indicators",
-      "licenseUrl": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    "market": {
-      "source": null,
-      "licenseUrl": null
-    },
     "bondstatsNotice": "https://www.bondstats.org/data-license/"
   },
-  "sources": [
-    {
-      "name": "World Bank World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/CH/indicator/GC.DOD.TOTL.GD.ZS?format=json&per_page=100&date=1990:2030",
-      "status": "ok",
-      "rights": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    {
-      "name": "World Bank World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/CH/indicator/NY.GDP.MKTP.CD?format=json&per_page=100&date=1990:2030",
-      "status": "ok",
-      "rights": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    {
-      "name": "Sovereign yield source",
-      "url": null,
-      "status": "unavailable"
-    },
-    {
-      "name": "Swiss Federal Finance Administration",
-      "url": "https://www.efv.admin.ch/efv/en/home.html",
-      "status": "reference"
-    }
-  ]
+  "lastError": "HTTP 502"
 }

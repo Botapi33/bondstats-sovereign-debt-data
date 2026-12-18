@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "partial",
-  "generatedAt": "2026-12-17T14:33:49.179Z",
+  "generatedAt": "2026-12-18T14:19:18.809Z",
   "countryCount": 15,
   "countries": [
     {
@@ -9,11 +9,11 @@
       "code": "US",
       "name": "United States",
       "slug": "united-states",
-      "status": "error",
-      "referenceYear": null,
-      "grossDebtPctGdp": null,
-      "y10": null,
-      "lastError": "This operation was aborted"
+      "status": "live",
+      "referenceYear": 2025,
+      "grossDebtPctGdp": 117.6,
+      "y10": 4.77,
+      "debtDefinition": "Central government debt, total, % of GDP"
     },
     {
       "id": "jp",
@@ -31,11 +31,11 @@
       "code": "IT",
       "name": "Italy",
       "slug": "italy",
-      "status": "error",
-      "referenceYear": null,
-      "grossDebtPctGdp": null,
-      "y10": null,
-      "lastError": "This operation was aborted"
+      "status": "live",
+      "referenceYear": 2025,
+      "grossDebtPctGdp": 136.7,
+      "y10": 4.497,
+      "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
       "id": "de",
@@ -45,7 +45,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 62.8,
-      "y10": 3.21,
+      "y10": 3.25,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
@@ -68,18 +68,18 @@
       "referenceYear": null,
       "grossDebtPctGdp": null,
       "y10": null,
-      "lastError": "No recent rights-cleared debt observation"
+      "lastError": "HTTP 502"
     },
     {
       "id": "ca",
       "code": "CA",
       "name": "Canada",
       "slug": "canada",
-      "status": "live",
-      "referenceYear": 2025,
-      "grossDebtPctGdp": 0,
+      "status": "error",
+      "referenceYear": null,
+      "grossDebtPctGdp": null,
       "y10": null,
-      "debtDefinition": "Central government debt, total, % of GDP"
+      "lastError": "HTTP 502"
     },
     {
       "id": "au",
@@ -89,7 +89,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 0,
-      "y10": 4.762,
+      "y10": 4.668,
       "debtDefinition": "Central government debt, total, % of GDP"
     },
     {
@@ -119,11 +119,11 @@
       "code": "CH",
       "name": "Switzerland",
       "slug": "switzerland",
-      "status": "live",
-      "referenceYear": 2025,
-      "grossDebtPctGdp": 0,
+      "status": "error",
+      "referenceYear": null,
+      "grossDebtPctGdp": null,
       "y10": null,
-      "debtDefinition": "Central government debt, total, % of GDP"
+      "lastError": "HTTP 502"
     },
     {
       "id": "be",
@@ -167,7 +167,7 @@
       "referenceYear": null,
       "grossDebtPctGdp": null,
       "y10": null,
-      "lastError": "This operation was aborted"
+      "lastError": "HTTP 404"
     }
   ]
 }

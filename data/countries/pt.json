@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "live",
-  "generatedAt": "2026-12-17T14:33:49.179Z",
+  "generatedAt": "2026-12-18T14:19:18.809Z",
   "country": {
     "id": "pt",
     "code": "PT",
@@ -17,8 +17,8 @@
     "referenceYear": 2025,
     "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP",
     "grossDebtPctGdp": 89.2,
-    "grossDebtUsdBn": 309.2,
-    "nominalGdpUsdBn": 346.6,
+    "grossDebtUsdBn": 311,
+    "nominalGdpUsdBn": 348.6,
     "fiscalBalancePctGdp": 0.7,
     "realGrowthPct": 1.9,
     "inflationPct": 2.3,
