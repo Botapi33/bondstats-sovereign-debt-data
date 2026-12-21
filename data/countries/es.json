@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "status": "live",
-  "generatedAt": "2026-12-18T14:19:18.809Z",
+  "status": "error",
+  "generatedAt": "2026-12-21T17:08:32.608Z",
   "country": {
     "id": "es",
     "code": "ES",
@@ -13,28 +13,8 @@
     "dmo": "Tesoro Público",
     "dmoUrl": "https://www.tesoro.es/en"
   },
-  "fiscal": {
-    "referenceYear": 2025,
-    "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP",
-    "grossDebtPctGdp": 100.5,
-    "grossDebtUsdBn": 1919.2,
-    "nominalGdpUsdBn": 1909.7,
-    "fiscalBalancePctGdp": -2.4,
-    "realGrowthPct": 2.6,
-    "inflationPct": 2.7,
-    "nextYearDebtPctGdp": null,
-    "nextYear": null
-  },
-  "market": {
-    "asOf": "2026-11",
-    "y2": null,
-    "y5": null,
-    "y10": 3.888,
-    "y30": null,
-    "curveSource": "https://data-api.ecb.europa.eu/service/data/IRS/M.ES.L.L40.CI.0000.EUR.N.Z?format=csvdata",
-    "s2s10": null,
-    "s5s30": null
-  },
+  "fiscal": {},
+  "market": {},
   "ratings": {
     "sp": null,
     "moodys": null,
@@ -48,111 +28,9 @@
     "asOf": null,
     "sourceUrl": "https://www.tesoro.es/en"
   },
-  "history": {
-    "debtPctGdp": {
-      "1995": 61.6,
-      "1996": 65.4,
-      "1997": 64.3,
-      "1998": 62.4,
-      "1999": 60.9,
-      "2000": 57.8,
-      "2001": 54.1,
-      "2002": 51.2,
-      "2003": 47.7,
-      "2004": 45.3,
-      "2005": 42.4,
-      "2006": 39,
-      "2007": 35.7,
-      "2008": 39.6,
-      "2009": 53.1,
-      "2010": 60.3,
-      "2011": 69.5,
-      "2012": 89.6,
-      "2013": 100,
-      "2014": 104.4,
-      "2015": 102.5,
-      "2016": 102,
-      "2017": 101.2,
-      "2018": 99.8,
-      "2019": 97.7,
-      "2020": 119.3,
-      "2021": 115.7,
-      "2022": 109.3,
-      "2023": 105.3,
-      "2024": 101.4,
-      "2025": 100.5
-    },
-    "fiscalBalancePctGdp": {
-      "1995": -6.8,
-      "1996": -5.9,
-      "1997": -3.9,
-      "1998": -2.6,
-      "1999": -1.2,
-      "2000": -1.2,
-      "2001": -0.5,
-      "2002": -0.3,
-      "2003": -0.4,
-      "2004": -0.1,
-      "2005": 1.2,
-      "2006": 2.1,
-      "2007": 1.9,
-      "2008": -4.6,
-      "2009": -11.2,
-      "2010": -9.5,
-      "2011": -9.7,
-      "2012": -11.5,
-      "2013": -7.5,
-      "2014": -6,
-      "2015": -5.3,
-      "2016": -4.2,
-      "2017": -3.1,
-      "2018": -2.6,
-      "2019": -3.1,
-      "2020": -9.9,
-      "2021": -6.7,
-      "2022": -4.6,
-      "2023": -3.3,
-      "2024": -3.2,
-      "2025": -2.4
-    }
-  },
+  "history": {},
   "rights": {
-    "fiscal": {
-      "source": "Eurostat — Government deficit/surplus, debt and associated data (gov_10dd_edpt1)",
-      "licenseUrl": "https://ec.europa.eu/eurostat/help/copyright-notice"
-    },
-    "macro": {
-      "source": "World Bank World Development Indicators",
-      "licenseUrl": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    "market": {
-      "source": "https://data-api.ecb.europa.eu/service/data/IRS/M.ES.L.L40.CI.0000.EUR.N.Z?format=csvdata",
-      "licenseUrl": "https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html"
-    },
     "bondstatsNotice": "https://www.bondstats.org/data-license/"
   },
-  "sources": [
-    {
-      "name": "Eurostat — Government deficit/surplus, debt and associated data (gov_10dd_edpt1)",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&freq=A&unit=PC_GDP&sector=S13&na_item=GD&geo=ES",
-      "status": "ok",
-      "rights": "https://ec.europa.eu/eurostat/help/copyright-notice"
-    },
-    {
-      "name": "World Bank World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/ES/indicator/NY.GDP.MKTP.CD?format=json&per_page=100&date=1990:2030",
-      "status": "ok",
-      "rights": "https://datacatalog.worldbank.org/public-licenses"
-    },
-    {
-      "name": "Sovereign yield source",
-      "url": "https://data-api.ecb.europa.eu/service/data/IRS/M.ES.L.L40.CI.0000.EUR.N.Z?format=csvdata",
-      "status": "ok"
-    },
-    {
-      "name": "Tesoro Público",
-      "url": "https://www.tesoro.es/en",
-      "status": "reference"
-    }
-  ]
+  "lastError": "HTTP 504"
 }
