@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "partial",
-  "generatedAt": "2026-12-21T17:08:32.608Z",
+  "generatedAt": "2026-12-22T01:48:01.981Z",
   "countryCount": 15,
   "countries": [
     {
@@ -23,7 +23,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 0,
-      "y10": 2.733,
+      "y10": 2.744,
       "debtDefinition": "Central government debt, total, % of GDP"
     },
     {
@@ -31,11 +31,11 @@
       "code": "IT",
       "name": "Italy",
       "slug": "italy",
-      "status": "error",
-      "referenceYear": null,
-      "grossDebtPctGdp": null,
-      "y10": null,
-      "lastError": "This operation was aborted"
+      "status": "live",
+      "referenceYear": 2025,
+      "grossDebtPctGdp": 136.7,
+      "y10": 4.497,
+      "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
       "id": "de",
@@ -101,7 +101,7 @@
       "referenceYear": null,
       "grossDebtPctGdp": null,
       "y10": null,
-      "lastError": "HTTP 504"
+      "lastError": "This operation was aborted"
     },
     {
       "id": "nl",
