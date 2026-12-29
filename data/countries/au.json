@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "live",
-  "generatedAt": "2026-12-29T02:34:54.380Z",
+  "generatedAt": "2026-12-29T15:55:43.064Z",
   "country": {
     "id": "au",
     "code": "AU",
@@ -26,13 +26,13 @@
     "nextYear": null
   },
   "market": {
-    "asOf": "2026-12-16",
-    "y2": 4.465,
-    "y5": 4.34,
-    "y10": 4.668,
+    "asOf": "2026-12-23",
+    "y2": 4.583,
+    "y5": 4.49,
+    "y10": 4.823,
     "y30": null,
     "curveSource": "https://raw.githubusercontent.com/Botapi33/bondstats-global-yield-curve-database/main/data/markets/au.json",
-    "s2s10": 20.3,
+    "s2s10": 24,
     "s5s30": null
   },
   "ratings": {
