@@ -1,7 +1,7 @@
 {
   "version": 2,
   "status": "partial",
-  "generatedAt": "2026-12-30T00:56:28.206Z",
+  "generatedAt": "2026-12-30T15:30:03.674Z",
   "countryCount": 15,
   "countries": [
     {
@@ -45,7 +45,7 @@
       "status": "live",
       "referenceYear": 2025,
       "grossDebtPctGdp": 62.8,
-      "y10": 3.4,
+      "y10": 3.38,
       "debtDefinition": "General government consolidated gross debt (Maastricht debt), % of GDP"
     },
     {
